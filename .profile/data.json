@@ -1,0 +1,339 @@
+{
+ "key": "42c15afc",
+ "stars": 27,
+ "contributions": 184,
+ "repos": 16,
+ "followers": 15,
+ "languages": [
+  [
+   "JavaScript",
+   1689650
+  ],
+  [
+   "Python",
+   506687
+  ],
+  [
+   "TypeScript",
+   340467
+  ],
+  [
+   "HTML",
+   254554
+  ],
+  [
+   "CSS",
+   104199
+  ],
+  [
+   "PLpgSQL",
+   55130
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 18,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 11
+ },
+ "pins": [
+  {
+   "name": "Tamuin",
+   "url": "https://github.com/Nadiril/Tamuin",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Jajannya-Mimitha",
+   "url": "https://github.com/Nadiril/Jajannya-Mimitha",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Madrasah-Aliyah-Ibrahimy",
+   "url": "https://github.com/Nadiril/Madrasah-Aliyah-Ibrahimy",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Buku-Tamu-Mobile",
+   "url": "https://github.com/Nadiril/Buku-Tamu-Mobile",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Magangku",
+   "url": "https://github.com/Nadiril/Magangku",
+   "text": "This project was created to fulfill my course assignments.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Tamuin",
+   "url": "https://github.com/Nadiril/Tamuin",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Magangku",
+   "url": "https://github.com/Nadiril/Magangku",
+   "text": "This project was created to fulfill my course assignments.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Buku-Tamu-Mobile",
+   "url": "https://github.com/Nadiril/Buku-Tamu-Mobile",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "inventory-app-gemmari",
+   "url": "https://github.com/Nadiril/inventory-app-gemmari",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "M.-Nadiril-Khoir-Portofolio",
+   "url": "https://github.com/Nadiril/M.-Nadiril-Khoir-Portofolio",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Jajannya-Mimitha",
+   "url": "https://github.com/Nadiril/Jajannya-Mimitha",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Basic-CRUD",
+   "url": "https://github.com/Nadiril/Basic-CRUD",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Prompthub",
+   "url": "https://github.com/Nadiril/Prompthub",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "GraphQL",
+   "url": "https://github.com/Nadiril/GraphQL",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Portofolio-Habib-Rahman",
+   "url": "https://github.com/Nadiril/Portofolio-Habib-Rahman",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Madrasah-Aliyah-Ibrahimy",
+   "url": "https://github.com/Nadiril/Madrasah-Aliyah-Ibrahimy",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "HTML-CSS-For-beginner",
+   "url": "https://github.com/Nadiril/HTML-CSS-For-beginner",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Sistem-Informasi-Berbasis-Web",
+   "url": "https://github.com/Nadiril/Sistem-Informasi-Berbasis-Web",
+   "text": "Kumpulan project dan materi yang pelajari di matakuliah ini",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Sistem-informasi-berbasis-Mobile",
+   "url": "https://github.com/Nadiril/Sistem-informasi-berbasis-Mobile",
+   "text": "Kumpulan materi & project SIBM",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Nadiril",
+   "url": "https://github.com/Nadiril/Nadiril",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "chat-project-pokmas",
+   "url": "https://github.com/Nadiril/chat-project-pokmas",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
