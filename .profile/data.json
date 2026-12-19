@@ -1,5 +1,5 @@
 {
- "key": "42c15afc",
+ "key": "906697db",
  "stars": 27,
  "contributions": 184,
  "repos": 16,
@@ -134,9 +134,13 @@
    {
     "c": 3,
     "day": 18,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 19,
+    "today": true
+   }
   ]
  ],
  "streak": {
