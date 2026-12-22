@@ -1,13 +1,13 @@
 {
- "key": "fd654947",
+ "key": "809c5233",
  "stars": 27,
- "contributions": 187,
+ "contributions": 189,
  "repos": 16,
  "followers": 15,
  "languages": [
   [
    "JavaScript",
-   1721600
+   34911421
   ],
   [
    "Python",
@@ -15,7 +15,7 @@
   ],
   [
    "TypeScript",
-   340467
+   340640
   ],
   [
    "HTML",
@@ -114,9 +114,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -214,10 +218,10 @@
   {
    "name": "M.-Nadiril-Khoir-Portofolio",
    "url": "https://github.com/Nadiril/M.-Nadiril-Khoir-Portofolio",
-   "text": "",
+   "text": "My Portofolio",
    "fork": false,
    "stars": 2,
-   "language": "Python",
+   "language": "JavaScript",
    "topics": []
   },
   {
