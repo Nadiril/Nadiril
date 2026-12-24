@@ -1,5 +1,5 @@
 {
- "key": "ce418f12",
+ "key": "c8cca230",
  "stars": 27,
  "contributions": 189,
  "repos": 16,
@@ -124,15 +124,19 @@
    {
     "c": 0,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 11
  },
  "pins": [
