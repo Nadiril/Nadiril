@@ -1,5 +1,5 @@
 {
- "key": "baa528e",
+ "key": "a224b70a",
  "stars": 28,
  "contributions": 193,
  "repos": 17,
@@ -129,9 +129,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
